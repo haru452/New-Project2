@@ -314,6 +314,7 @@ public partial class controller
         isPiloting = true;
         remoteFiring = false;
         fireInput = false;
+        if (joinLog != null) joinLog._Boarded(this);    // 前と違う機体なら、その出撃の点数は 0 から（加護の +10 より先に）
         if (joinLog != null) joinLog._UseBlessing();   // 折り鶴の加護: 乗った時に 1 回だけ +10 点
         if (joinLog != null && joinLog.achievements != null) joinLog.achievements._AddBoard();   // 称号「パイロット」: 乗った回数
         if (gunSight != null) gunSight.SetActive(true);
