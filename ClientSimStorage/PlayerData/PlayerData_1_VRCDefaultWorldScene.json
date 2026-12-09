@@ -88,19 +88,19 @@
     }
   },
   "worldSentBadge": {
-    "LastUpdated": "2026-11-08T14:18:25.4831745+09:00",
+    "LastUpdated": "2026-11-08T21:56:56.5372934+09:00",
     "Key": "worldSentBadge",
     "Value": {
       "type": "Int",
-      "value": 22
+      "value": 11
     }
   },
   "achvSel": {
-    "LastUpdated": "2026-11-08T14:18:11.2095279+09:00",
+    "LastUpdated": "2026-11-08T21:56:45.2282785+09:00",
     "Key": "achvSel",
     "Value": {
       "type": "Int",
-      "value": 22
+      "value": 11
     }
   },
   "achvMuseum": {
@@ -128,11 +128,11 @@
     }
   },
   "achvBoard": {
-    "LastUpdated": "2026-11-08T18:25:35.220051+09:00",
+    "LastUpdated": "2026-11-08T22:24:06.6060107+09:00",
     "Key": "achvBoard",
     "Value": {
       "type": "Int",
-      "value": 72
+      "value": 75
     }
   },
   "achvLoss": {

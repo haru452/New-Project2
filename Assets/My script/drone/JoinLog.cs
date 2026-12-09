@@ -226,6 +226,19 @@ public class JoinLog : UdonSharpBehaviour
         duoScore = 0; duoA = 0; duoS = 0; duoC = 0; duoMode = 0;
     }
 
+    // 機体に乗った（controller から）。降りても点数は続くが、前と違う機体に乗ったら、その出撃の点数は 0 から
+    private controller lastPlane;
+    public void _Boarded(controller c)
+    {
+        if (lastPlane != null && c != lastPlane)
+        {
+            guidedUsed = false;
+            soloScore = 0; soloA = 0; soloS = 0; soloC = 0; soloMode = 0;
+            duoScore = 0; duoA = 0; duoS = 0; duoC = 0; duoMode = 0;
+        }
+        lastPlane = c;
+    }
+
     public int _RunScore(bool duo) { return duo ? duoScore : soloScore; }
     public int _RunAir(bool duo) { return duo ? duoA : soloA; }
     public int _RunShips(bool duo) { return duo ? duoS : soloS; }

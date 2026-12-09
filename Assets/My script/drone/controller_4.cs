@@ -450,7 +450,7 @@ public partial class controller
         if (!isVR && Input.GetKeyDown(KeyCode.G)) ToggleGear();
         if (!isVR && Input.GetKeyDown(KeyCode.X)) DropFlares();
         // デスクトップ: Enter で機体から降りる（SaccFlight と同じ。Space は撃つのに使う）
-        if (!isVR && (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.KeypadEnter)) && station != null) station.ExitStation(Networking.LocalPlayer);
+        UpdateExitKey();   // Enter / VR のジャンプで降りる（飛行中は 1 秒長押し。controller_8）
 
         if (!hasTakenOff && catapult == null && !grounded && !floating && altitude > 30f) hasTakenOff = true;
         // カタパルト以外（水面から）で飛び立った時も、3 秒後から

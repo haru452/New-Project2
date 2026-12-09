@@ -314,6 +314,7 @@ public partial class controller
         isPiloting = true;
         remoteFiring = false;
         fireInput = false;
+        if (joinLog != null) joinLog._Boarded(this);    // 前と違う機体なら、その出撃の点数は 0 から（加護の +10 より先に）
         if (joinLog != null) joinLog._UseBlessing();   // 折り鶴の加護: 乗った時に 1 回だけ +10 点
         if (joinLog != null && joinLog.achievements != null) joinLog.achievements._AddBoard();   // 称号「パイロット」: 乗った回数
         if (gunSight != null) gunSight.SetActive(true);
@@ -426,10 +427,26 @@ public partial class controller
     }
 
     // 座席は Disable Station Exit をオンにしている（オフだとWASDで降りてしまう）ので、自分で降ろす
-    //  VR: ジャンプボタンで降りる。デスクトップ: Space は撃つのに使うので、降りるのは Enter（controller_4 の UpdateVoice）
+    //  デスクトップ: Enter（Space は撃つのに使う）。VR: ジャンプボタン
+    //  止まっている時（地上・甲板・水面・遅い）はすぐ降りる。飛んでいる時は 1 秒押し続けた時だけ（撃とうとして間違えて押しても降りない）
+    private bool vrJumpHeld;
+    private float exitHoldStart = -1f;
     public override void InputJump(bool value, UdonInputEventArgs args)
     {
-        if (!value || !isPiloting || station == null || !isVR) return;
-        station.ExitStation(Networking.LocalPlayer);
+        if (!isVR) return;
+        vrJumpHeld = value;
+    }
+    void UpdateExitKey()
+    {
+        if (!isPiloting || station == null) { exitHoldStart = -1f; return; }
+        bool held = isVR ? vrJumpHeld : (Input.GetKey(KeyCode.Return) || Input.GetKey(KeyCode.KeypadEnter));
+        if (!held) { exitHoldStart = -1f; return; }
+        if (exitHoldStart < 0f) exitHoldStart = Time.time;
+        bool stopped = (grounded || floating || catapult != null) && airspeed < 15f;
+        if (stopped || Time.time - exitHoldStart >= 1f)
+        {
+            exitHoldStart = -1f; vrJumpHeld = false;
+            station.ExitStation(Networking.LocalPlayer);
+        }
     }
 }
