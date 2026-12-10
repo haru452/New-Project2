@@ -3,6 +3,7 @@
 VRChat の空戦ワールドです。潜水空母 **I-402** の格納庫から戦闘機で出撃し、ガウリア帝国の戦闘機・軍艦・基地と戦います。
 表示は **English / 日本語 / 中文** の 3 言語で切り替えられます。
 
+[VRChatでワールドを開く](https://vrchat.com/home/launch?worldId=wrld_3e5e0da3-818c-4e38-bde2-8302200ae87a)
 ## 遊び方
 
 1. main room（I-402 の艦橋）でモードを選ぶ
