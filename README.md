@@ -4,6 +4,12 @@ VRChat の空戦ワールドです。潜水空母 **I-402** の格納庫から�
 表示は **English / 日本語 / 中文** の 3 言語で切り替えられます。
 
 [VRChatでワールドを開く](https://vrchat.com/home/launch?worldId=wrld_3e5e0da3-818c-4e38-bde2-8302200ae87a)
+
+<img width="520" height="390" alt="画像を複数枚読み込む" src="https://github.com/user-attachments/assets/b9bed926-0500-47a9-92d2-1cf7a6acbd5a" />
+
+
+<img width="680" height="362" alt="スクリーンショット 2026-11-08 160339" src="https://github.com/user-attachments/assets/ed4b82f4-41c5-4c8c-9c06-ccfcddedaf01" />
+
 ## 遊び方
 
 1. main room（I-402 の艦橋）でモードを選ぶ
