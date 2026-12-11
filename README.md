@@ -11,6 +11,7 @@ VRChat の空戦ワールドです。潜水空母 **I-402** の格納庫から�
 <img width="680" height="362" alt="スクリーンショット 2026-11-08 160339" src="https://github.com/user-attachments/assets/ed4b82f4-41c5-4c8c-9c06-ccfcddedaf01" />
 
 <img width="480" height="198" alt="画面録画_small" src="https://github.com/user-attachments/assets/274b5195-5183-46e4-bf00-d5f6abdd80a1" />
+
 動画は画質が悪いのは容量の問題であり、実際はもっときれいです。
 
 
