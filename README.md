@@ -1,86 +1,88 @@
-# ［WIP］ペラゴス諸島（Pelagos Islands）
+# [WIP] Pelagos Islands
 
-VRChat の空戦ワールドです。潜水空母 **I-402** の格納庫から戦闘機で出撃し、ガウリア帝国の戦闘機・軍艦・基地と戦います。
-表示は **English / 日本語 / 中文** の 3 言語で切り替えられます。
+English | [日本語](README.ja.md)
 
-[VRChatでワールドを開く](https://vrchat.com/home/launch?worldId=wrld_3e5e0da3-818c-4e38-bde2-8302200ae87a)
+An air combat world for VRChat. Take off in a fighter from the hangar of the submarine aircraft carrier **I-402** and fight the Gauria Empire's fighters, warships and bases.
+The world can be shown in three languages: **English / 日本語 / 中文**.
 
-<img width="520" height="390" alt="画像を複数枚読み込む" src="https://github.com/user-attachments/assets/b9bed926-0500-47a9-92d2-1cf7a6acbd5a" />
+[Open the world in VRChat](https://vrchat.com/home/launch?worldId=wrld_3e5e0da3-818c-4e38-bde2-8302200ae87a)
 
-
-<img width="680" height="362" alt="スクリーンショット 2026-11-08 160339" src="https://github.com/user-attachments/assets/ed4b82f4-41c5-4c8c-9c06-ccfcddedaf01" />
-
-<img width="480" height="198" alt="画面録画_small" src="https://github.com/user-attachments/assets/274b5195-5183-46e4-bf00-d5f6abdd80a1" />
-
-動画は画質が悪いのは容量の問題であり、実際はもっときれいです。
+<img width="520" height="390" alt="Several screenshots of the world" src="https://github.com/user-attachments/assets/b9bed926-0500-47a9-92d2-1cf7a6acbd5a" />
 
 
-## 遊び方
+<img width="680" height="362" alt="Screenshot 2026-11-08 160339" src="https://github.com/user-attachments/assets/ed4b82f4-41c5-4c8c-9c06-ccfcddedaf01" />
 
-1. main room（I-402 の艦橋）でモードを選ぶ
-2. 格納庫の機体（10 機）をクリックして操縦席に座る
-3. カタパルトから発進し、敵を攻撃して点数をかせぐ
-4. 撃墜されると格納庫に戻る。何度でも出撃できる
+<img width="480" height="198" alt="Screen recording (small)" src="https://github.com/user-attachments/assets/274b5195-5183-46e4-bf00-d5f6abdd80a1" />
 
-### モード
-| モード | 内容 |
+The video quality is low only because of the file size limit. It looks much better in the game.
+
+
+## How to play
+
+1. Choose a mode in the main room (the bridge of the I-402)
+2. Click one of the aircraft in the hangar (10 in total) to sit in the cockpit
+3. Launch from the catapult and attack enemies to earn points
+4. If you are shot down, you return to the hangar. You can take off as many times as you like
+
+### Modes
+| Mode | Description |
 |---|---|
-| 普通 | 敵が攻撃してくる。点数をかせいで空母の艦隊を沈めるのが目標 |
-| 遊覧 | こちらから攻撃しなければ、敵は攻撃してこない。島や海を見て回れる |
-| ハード | 2027 年公開予定（今は選べない） |
+| Normal | Enemies attack you. The goal is to earn points and sink the carrier fleet |
+| Sightseeing | Enemies do not attack unless you attack them first. Fly around and enjoy the islands and the sea |
+| Hard | Coming in 2027 (not selectable yet) |
 
-### 点数
-| 目標 | 点数 |
+### Points
+| Target | Points |
 |---|---|
-| 敵の戦闘機 | 10 点 |
-| 空母の戦闘機 | 14 点 |
-| 軍艦 | 6 点 |
-| 貨物船 | 2 点（沈めると弾が満タンになる） |
-| ペラゴス基地の建物 | 4 点（全部壊すと +100 点） |
-| 空母 | 200 点（沈むまでに削った割合でみんなで分ける） |
+| Enemy fighter | 10 |
+| Carrier fighter | 14 |
+| Warship | 6 |
+| Cargo ship | 2 (sinking one fully refills your ammo) |
+| Pelagos Base building | 4 (destroy them all for +100) |
+| Carrier | 200 (shared among everyone by the share of damage each player dealt before it sank) |
 
-### 空母の艦隊
-出撃してからしばらく（10 分）すると、作戦範囲の外から敵の空母の艦隊がやってきます。
-護衛のうち 2 隻は対空砲を持ち、こちらのミサイルを撃ち落とそうとします。空母をミサイル 10 発で沈めれば勝利で、そのとき機体に乗っている人は「勝利の部屋」へ移動します。
+### The carrier fleet
+A while after you take off (10 minutes), an enemy carrier fleet arrives from outside the area of operations.
+Two of its escorts carry anti-aircraft guns and try to shoot down your missiles. Sink the carrier with 10 missiles to win. Everyone who is in an aircraft at that moment is moved to the Victory Room.
 
-### 燃料・修理・作戦範囲
-- 燃料は全開で約 7 分。I-402・アストラル空港・味方の滑走路に降りると、燃料・修理・弾の補充ができる
-- アストラル空港から 2.5km 以内は非戦闘地域
-- 作戦範囲の外に出ると、司令部の声・文字・矢印で警告される
+### Fuel, repairs and the area of operations
+- Fuel lasts about 7 minutes at full throttle. Land at the I-402, Astral Airport or a friendly runway to refuel, repair and reload
+- The area within 2.5 km of Astral Airport is a non-combat zone
+- If you leave the area of operations, Command warns you by voice, text and an arrow
 
-## 操作（デスクトップ。SaccFlight と同じ配置）
+## Controls (desktop, same layout as SaccFlight)
 
-| キー | 操作 |
+| Key | Action |
 |---|---|
-| W / S（↑ / ↓） | 機首の上げ下げ |
-| A / D（← / →） | 左右に傾ける |
-| Q / E | 機首を左右に向ける |
-| Left Shift / Left Ctrl | スロットルを上げる / 下げる |
-| 1 / 2 / 3 / 4 | 武器の選択（機銃 / ミサイル / ロックオンミサイル / 魚雷） |
-| 左クリック・Space | 撃つ |
-| X | フレア |
-| B | ブレーキ |
-| F | フラップ |
-| G | 脚の出し入れ |
-| T | 自動で上昇して加速 |
-| H | 計器だけの表示に切り替え |
-| M | 音声案内のオン / オフ |
-| P | 砲塔の操作 |
-| Enter | 機体から降りる（飛んでいる間は 1 秒長押し） |
+| W / S (↑ / ↓) | Pitch the nose up / down |
+| A / D (← / →) | Roll left / right |
+| Q / E | Yaw the nose left / right |
+| Left Shift / Left Ctrl | Throttle up / down |
+| 1 / 2 / 3 / 4 | Select weapon (gun / missile / lock-on missile / torpedo) |
+| Left click, Space | Fire |
+| X | Flares |
+| B | Brake |
+| F | Flaps |
+| G | Raise / lower landing gear |
+| T | Auto climb and accelerate |
+| H | Switch to instruments-only view |
+| M | Voice guidance on / off |
+| P | Control the turret |
+| Enter | Exit the aircraft (hold for 1 second while flying) |
 
-VR では、左トリガーを短く押すと武器の切り替え、1 秒長押しで音声案内のオン / オフです。
-HUD の見かたは、main room の板に番号付きで説明があります。
+In VR, a short press of the left trigger switches weapons, and holding it for 1 second turns voice guidance on or off.
+A numbered guide to the HUD is on a board in the main room.
 
-## ワールドの場所
+## Places in the world
 
-- **main room（I-402 の艦橋）**: モードの切り替え、ルール・HUD・クレジットの板、世界ランキング、称号の板
-- **博物館**: ペラゴス諸島の戦いの歴史。弔いの箱に折り鶴を納められる
-- **勝利の部屋**: 空母を沈めたときに機体に乗っていた人が来る
-- **歴史の間**: ？？？
+- **Main room (the bridge of the I-402)**: mode switch, boards for the rules, HUD and credits, the World Ranking, and the title board
+- **Museum**: the history of the battles in the Pelagos Islands. You can offer paper cranes at the memorial box
+- **Victory Room**: where players who were in an aircraft when the carrier sank are sent
+- **History Room**: ???
 
-## 世界ランキングと称号
+## World Ranking and titles
 
-- **世界ランキング**: インスタンスをまたいで最高点を競う。参加は自分で選ぶ（最初はオフ）。送るのは最高点と選んだ称号の番号だけで、名前は送らない。記録を送るには VRChat の設定「Allow Untrusted URLs」をオンにする必要がある。仕組みは `ScoreServer/` と `ScoreServer/qiita_article_draft.md` にまとめてある
-- **称号（アチーブメント）**: 全部で 22 個（隠し称号もある）。選んだ称号はランキングに《》で表示される
+- **World Ranking**: compete for the best score across instances. Joining is your choice (off by default). Only your best score and the number of the title you chose are sent; your name is not. To send your score, turn on "Allow Untrusted URLs" in VRChat's settings. How it works is described in `ScoreServer/` and `ScoreServer/qiita_article_draft.md` (in Japanese)
+- **Titles (achievements)**: 22 in total, including hidden ones. The title you choose is shown in the ranking inside 《》
 
 ---
